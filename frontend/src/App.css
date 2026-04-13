@@ -1,0 +1,140 @@
+/*.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+*/
+
+/* Alap */
+body {
+  background-color: #f5f7fa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Konténer */
+.container{
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Cím */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Dropdown */
+select {
+  max-width: 300px;
+}
+
+/* Táblázat */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+/* Fejléc */
+thead {
+  background-color: #343a40;
+  color: white;
+}
+
+/* Cellák */
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+/* Sorok */
+tbody tr {
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+/* Hover effekt */
+tbody tr:hover {
+  background-color: #e9ecef;
+}
+
+/* Kiválasztott sor (ha akarod később state-ből) */
+.selected {
+  background-color: #adb5bd !important;
+}
+
+/* Recept kártya */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Kép */
+img {
+  border-radius: 8px;
+}
+
+/* 📱 MOBIL NÉZET */
+@media (max-width: 600px) {
+
+  .container {
+    width: 95%;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 6px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
